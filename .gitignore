@@ -1,0 +1,8 @@
+﻿venv/
+.env
+*.db
+__pycache__/
+sample_crm.json
+sample_web.html
+sample_communities.html
+openapi.json
